@@ -6,6 +6,17 @@
   unpublished: true
 
 
+- title: "Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method"
+  author: Cooper Simpson, Stephen Becker
+  year: 2026
+  unpublished: true
+  arXiv: 2612.15946
+  id: RSFN
+  abstract: "We present a novel second-order method for smooth unconstrained non-convex optimization which we call Regularized Saddle-Free Newton (R-SFN). This work builds upon several existing ideas related to improving the theoretical and practical performance of Newton's method. In particular, we develop a non-linear transformation of the Hessian which ensures it is positive definite at each iteration by approximating the regularized matrix absolute value. We show that, with a particular form of regularization proportional to the norm of the gradient and an appropriate deterministic perturbation, our method converges globally to approximate second-order stationarity with O(ϵ−3/2) iteration complexity. Moreover, our method inherits the property of local quadratic convergence that is central to Newton-type methods. Beyond theory, we describe an efficient matrix-free Krylov subspace method for computing the update via Lanczos function approximation (LFA), ensuring our algorithm is scalable to higher dimensional problems. Furthermore, we detail a simple linesearch procedure that circumvents knowledge of any global constants. Using the CUTEst optimization benchmark, we empirically show that R-SFN is competitive with Adaptive Regularization with Cubics (ARC), which is considered among the state of the art for general non-convex solvers."
+  code: https://github.com/RS-Coop/R-SFN
+
+
+
 - title: "Uncertainty Quantification for Quantum Fidelity Estimation"
   author: Kuchibhotla Aditi, Stephen Becker
   year: 2026
@@ -335,7 +346,7 @@ We demonstrate our findings with two careful numerical experiments on synthetic 
 # title: Quadrature Sampling of Parametric Models with Bi-fidelity Boosting
 
 - arXiv: 2209.05662
-  title: Fast Algorithms for Monotone Lower Subsets of Kronecker Least Squares Problems
+  title: Fast algorithms for least squares problems with Kronecker lower subsets
   author: Osman Malik, Yiming Xu, Nuojin Cheng, Stephen Becker, Alireza Doostan, Akil Narayan
   unpublished: false
   DOI: https://doi.org/10.1007/s10915-026-03224-9
@@ -343,7 +354,7 @@ We demonstrate our findings with two careful numerical experiments on synthetic 
   year: 2026
   code: https://github.com/CU-UQ/monotone-lower-set/
   id: monotone-sampling
-  abstract: Approximate solutions to large least squares problems can be computed efficiently using leverage score-based row-sketches, but directly computing the leverage scores, or sampling according to them with naive methods, still requires an expensive manipulation and processing of the design matrix. In this paper we develop efficient leverage score-based sampling methods for matrices with certain Kronecker product-type structure; in particular we consider matrices that are monotone lower column subsets of Kronecker product matrices. Our discussion is general, encompassing least squares problems on infinite domains, in which case matrices formally have infinitely many rows. We briefly survey leverage score-based sampling guarantees from the numerical linear algebra and approximation theory communities, and follow this with efficient algorithms for sampling when the design matrix has Kronecker-type structure. Our numerical examples confirm that sketches based on exact leverage score sampling for our class of structured matrices achieve superior residual compared to approximate leverage score sampling methods.
+  abstract: Approximate solutions to large least squares problems can be computed efficiently using leverage score-based row-sketches, but directly computing the leverage scores, or sampling according to them with naive methods, still requires an expensive manipulation and processing of the design matrix. In this paper we develop efficient leverage score-based sampling methods for matrices with certain Kronecker product-type structure; in particular we consider matrices that are monotone lower column subsets of Kronecker product matrices. Our discussion is general, encompassing least squares problems on infinite domains, in which case matrices formally have infinitely many rows. We briefly survey leverage score-based sampling guarantees from the numerical linear algebra and approximation theory communities, and follow this with efficient algorithms for sampling when the design matrix has Kronecker-type structure. Our numerical examples confirm that sketches based on exact leverage score sampling for our class of structured matrices achieve superior residual compared to approximate leverage score sampling methods.  Note -- old name was 'Fast Algorithms for Monotone Lower Subsets of Kronecker Least Squares Problems'
 # Submitted to SISC, Oct 11 2022
 
 - title: (POSTER) Empirical Results Suggest Quasi-Monte Carlo Sampling Increases Accuracy in the Estimation of Annual Energy Production from Operational Data
