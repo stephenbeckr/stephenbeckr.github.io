@@ -13,6 +13,14 @@
 
 # Postdocs
 
+- name: Alex Pinard
+  short: Postdoc, joint with Alireza Doostan
+  long: joined Aug 2026; PhD from Mines
+  photo: AlexPinard.jpeg
+  github: https://github.com/pinarda
+  google-scholar: https://scholar.google.com/citations?user=TTjYpw4AAAAJ&hl=en
+  linkedin: https://www.linkedin.com/in/alexpinard/
+
 - name: Cristian López Ruano
   short: Postdoc, joint with David Bortz
   long: joined Aug 2025; PhD from Nebraska
@@ -113,7 +121,7 @@
   graduated: true
 
 - name: Jacob Spainhour
-  short: PhD student
+  short: PhD 2025
   photo: Jacob.jpeg
   long: Started CU 2020. Ultrasound, experimental design
   github: https://github.com/jcs15c
@@ -121,14 +129,14 @@
   graduated: true
 
 - name: Akshay Seshadri
-  short: PhD student (physics)
+  short: PhD 2025 (physics)
   photo: Unknown.png
   github: https://github.com/akshayseshadri
   long: Started CU 2018, jointly advised by Graeme Smith and Manny Knill. On graduation, working for Global Technology Applied Research at JPMorgan Chase
   graduated: true
 
 - name: Nuojin (Noki) Cheng
-  short: PhD student, co-advised
+  short: PhD 2024, co-advised
   photo: Noki.webp
   github: https://github.com/NUOJIN
   linkedin: https://www.linkedin.com/in/nuojincheng/
@@ -138,7 +146,7 @@
 
 - name: Alex McManus
   linkedin: https://www.linkedin.com/in/alex-mcmanus-78113a127/
-  short: PhD student, co-advised
+  short: PhD 2025, co-advised
   photo: Alex.jpeg
   long: Started CU 2020, main advisor is Nicholas Dwork (CU Anschutz). MRI. On graduation, working for ICR.
   graduated: true
@@ -233,6 +241,11 @@
 
 
 # Masters students, approximately newest to oldest
+- name: Tony Samour
+  short: MS 2026, joint with Shalom Ruben
+  long: analog dynamical systems
+  linkedin: https://www.linkedin.com/in/tony-samour/
+  photo: Tony.jpeg
 
 - name: Kevin Brar (né Stull)
   short: MS 2025
@@ -275,6 +288,7 @@
   photo: CooperSimpson.jpg
   google-scholar: https://scholar.google.com/citations?hl=en&user=rHbpN-YAAAAJ
   graduated: true
+  github: https://github.com/RS-Coop
 
 
 - name: Jacob Tiede
@@ -352,6 +366,7 @@
   photo: Magnus.jpeg
   linkedin: https://www.linkedin.com/in/magnus-miller1/
   github: https://github.com/magnuswmiller
+  graduated: true
 
 
 - name: Claudia Chen
